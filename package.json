@@ -1,0 +1,23 @@
+{
+  "name": "nexus-5file-ai-platform",
+  "version": "1.0.0",
+  "description": "Multi-Personality AI Bot Platform (Web + Telegram + WhatsApp Web.js)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "axios": "^1.7.7",
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "express-rate-limit": "^7.4.1",
+    "jsonwebtoken": "^9.0.2",
+    "qrcode": "^1.5.4",
+    "telegraf": "^4.16.3",
+    "whatsapp-web.js": "^1.26.0"
+  }
+}
